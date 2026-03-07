@@ -41,3 +41,14 @@ CREATE TABLE Factura_Venta (
     FOREIGN KEY (Id_Usuario) REFERENCES Usuario(Id_Usu),
     FOREIGN KEY (Id_Tienda) REFERENCES Tienda(Id_Tienda)
 );
+
+CREATE TABLE Ventas (
+    Id_Ventas INT PRIMARY KEY,
+    Cantidad INT,
+    Tipo_Descuento VARCHAR(50),
+    Valor_Descuento DECIMAL(10,2),
+    Id_Factura INT,
+    Id_Producto INT,
+    FOREIGN KEY (Id_Factura) REFERENCES Factura_Venta(Id_Factura_Venta),
+    FOREIGN KEY (Id_Producto) REFERENCES Producto(Id_Producto)
+);
