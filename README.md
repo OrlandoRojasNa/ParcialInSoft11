@@ -1,8 +1,6 @@
 # ParcialInSoft11
 
-p# [Nombre del Proyecto de Grado]
-
-Este proyecto representa el desarrollo de un sistema integral de [Breve descripción: Ej. Gestión de Inventarios / Plataforma Educativa], enfocado en la eficiencia técnica y la integridad de la información. El desarrollo se ha estructurado bajo estándares de ingeniería de software para garantizar escalabilidad y robustez.
+ Parcial 1 Ingenieria de Software II
 
 ---
 
@@ -21,7 +19,7 @@ La persistencia de datos es el núcleo de este sistema. Se ha seleccionado **Pos
 ### Modelo Entidad-Relación (MER)
 El diseño lógico se basa en una arquitectura normalizada para mitigar la redundancia y optimizar el rendimiento de las consultas. A continuación, se presenta el esquema visual del modelo:
 
-![Modelo Entidad Relación](./img/mer.png)
+![Modelo Entidad Relación](./img/MER.png)
 
 > **Nota para el despliegue:** La imagen anterior se encuentra alojada en la carpeta `/img`. Asegúrate de que el nombre del archivo coincida para una visualización correcta.
 
