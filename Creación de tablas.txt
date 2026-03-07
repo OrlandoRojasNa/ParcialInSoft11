@@ -59,3 +59,21 @@ CREATE TABLE Devolucion (
     Fecha_Devolucion DATE,
     FOREIGN KEY (Id_Producto) REFERENCES Producto(Id_Producto)
 );
+
+CREATE TABLE Tienda_Producto (
+    Id_Tienda_Producto INT PRIMARY KEY,
+    Id_Producto INT,
+    Id_Tienda INT,
+    Cantidad INT,
+    Saldo DECIMAL(10,2),
+    FOREIGN KEY (Id_Producto) REFERENCES Producto(Id_Producto),
+    FOREIGN KEY (Id_Tienda) REFERENCES Tienda(Id_Tienda)
+);
+
+CREATE TABLE Perfil_Usuario (
+    Id_Tip_Perfil INT PRIMARY KEY,
+    Id_Usuario INT,
+    Id_Perfil INT,
+    FOREIGN KEY (Id_Usuario) REFERENCES Usuario(Id_Usu),
+    FOREIGN KEY (Id_Perfil) REFERENCES Perfil(Id_Perfil)
+);
