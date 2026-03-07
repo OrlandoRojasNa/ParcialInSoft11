@@ -60,6 +60,17 @@ CREATE TABLE Devolucion (
     FOREIGN KEY (Id_Producto) REFERENCES Producto(Id_Producto)
 );
 
+CREATE TABLE Traslado (
+    Id_Traslado INT PRIMARY KEY,
+    Id_Tienda_Actual INT,
+    Id_Tienda_Nueva INT,
+    Id_Producto INT,
+    Fecha_Traslado DATE,
+    FOREIGN KEY (Id_Tienda_Actual) REFERENCES Tienda(Id_Tienda),
+    FOREIGN KEY (Id_Tienda_Nueva) REFERENCES Tienda(Id_Tienda),
+    FOREIGN KEY (Id_Producto) REFERENCES Producto(Id_Producto)
+);
+
 CREATE TABLE Tienda_Producto (
     Id_Tienda_Producto INT PRIMARY KEY,
     Id_Producto INT,
