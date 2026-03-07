@@ -125,3 +125,33 @@ CREATE TABLE Producto (
     Img VARCHAR(200),
     FOREIGN KEY (Tipo_Producto) REFERENCES Tipo_Producto(Id_Tip_Producto)
 );
+
+CREATE TABLE Departamento (
+    Id_Departamento INT PRIMARY KEY,
+    Departamento VARCHAR(100) NOT NULL
+);
+
+CREATE TABLE Municipio (
+    Id_Municipio INT PRIMARY KEY,
+    Municipio VARCHAR(100) NOT NULL,
+    Id_Departamento INT,
+    FOREIGN KEY (Id_Departamento) REFERENCES Departamento(Id_Departamento)
+);
+
+CREATE TABLE Bodega (
+    Id_Bodega INT PRIMARY KEY,
+    Telefono VARCHAR(20),
+    Direccion VARCHAR(150),
+    Id_Departamento INT,
+    FOREIGN KEY (Id_Departamento) REFERENCES Departamento(Id_Departamento)
+);
+
+CREATE TABLE Tipo_Producto (
+    Id_Tip_Producto INT PRIMARY KEY,
+    Tipo VARCHAR(100) NOT NULL
+);
+
+CREATE TABLE Perfil (
+    Id_Perfil INT PRIMARY KEY,
+    Tipo_Perfil VARCHAR(50) NOT NULL
+);
