@@ -9,9 +9,8 @@ Este proyecto representa el desarrollo de un sistema integral de [Breve descripc
 ## 👥 Equipo de Desarrollo
 El presente proyecto ha sido desarrollado por:
 
-* **[Nombre Completo 1]** - *Rol/Responsabilidad* - [GitHub](https://github.com/usuario1)
-* **[Nombre Completo 2]** - *Rol/Responsabilidad* - [GitHub](https://github.com/usuario2)
-* **[Nombre Completo 3]** - *Rol/Responsabilidad* - [GitHub](https://github.com/usuario3)
+* **Carlos Andres Rueda** - [GitHub](https://github.com/AndrexxR)
+* **Orlando Rojas Narváez** - [GitHub](https://github.com/OrlandoRojasNa)
 
 ---
 
