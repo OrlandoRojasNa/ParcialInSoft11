@@ -52,3 +52,10 @@ CREATE TABLE Ventas (
     FOREIGN KEY (Id_Factura) REFERENCES Factura_Venta(Id_Factura_Venta),
     FOREIGN KEY (Id_Producto) REFERENCES Producto(Id_Producto)
 );
+
+CREATE TABLE Devolucion (
+    Id_Devolucion INT PRIMARY KEY,
+    Id_Producto INT,
+    Fecha_Devolucion DATE,
+    FOREIGN KEY (Id_Producto) REFERENCES Producto(Id_Producto)
+);
