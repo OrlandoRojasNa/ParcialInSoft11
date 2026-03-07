@@ -10,7 +10,7 @@ CREATE TABLE Municipio (
     FOREIGN KEY (Id_Departamento) REFERENCES Departamento(Id_Departamento)
 );
 
-CREATE TABLE Bodeda (
+CREATE TABLE Bodega (
     Id_Bodega INT PRIMARY KEY,
     Telefono VARCHAR(20),
     Direccion VARCHAR(150),
@@ -76,4 +76,52 @@ CREATE TABLE Perfil_Usuario (
     Id_Perfil INT,
     FOREIGN KEY (Id_Usuario) REFERENCES Usuario(Id_Usu),
     FOREIGN KEY (Id_Perfil) REFERENCES Perfil(Id_Perfil)
+);
+
+CREATE TABLE Cliente (
+    Id_Cliente INT PRIMARY KEY,
+    Nombres VARCHAR(150),
+    N_Documento VARCHAR(50),
+    Email VARCHAR(100),
+    Telefono VARCHAR(20),
+    Direccion VARCHAR(150),
+    Id_Departamento INT,
+    Id_Usuario INT,
+    Fecha_Nacimiento DATE,
+    FOREIGN KEY (Id_Departamento) REFERENCES Departamento(Id_Departamento),
+    FOREIGN KEY (Id_Usuario) REFERENCES Usuario(Id_Usu)
+);
+
+CREATE TABLE Usuario (
+    Id_Usu INT PRIMARY KEY,
+    Nombre VARCHAR(100),
+    Apellido VARCHAR(100),
+    Usuario VARCHAR(50),
+    Psw VARCHAR(100),
+    Rol VARCHAR(50),
+    Id_Tienda INT,
+    FOREIGN KEY (Id_Tienda) REFERENCES Tienda(Id_Tienda)
+);
+
+CREATE TABLE Tienda (
+    Id_Tienda INT PRIMARY KEY,
+    Tienda VARCHAR(100),
+    Id_Departamento INT,
+    Direccion VARCHAR(150),
+    Id_Bodega INT,
+    FOREIGN KEY (Id_Departamento) REFERENCES Departamento(Id_Departamento),
+    FOREIGN KEY (Id_Bodega) REFERENCES Bodega(Id_Bodega)
+);
+
+CREATE TABLE Producto (
+    Id_Producto INT PRIMARY KEY,
+    Cod_Producto VARCHAR(50),
+    Valor_Uni DECIMAL(10,2),
+    Costo DECIMAL(10,2),
+    Cantidad_Llego INT,
+    Cantidad_Actual INT,
+    Tipo_Producto INT,
+    Descripcion VARCHAR(200),
+    Img VARCHAR(200),
+    FOREIGN KEY (Tipo_Producto) REFERENCES Tipo_Producto(Id_Tip_Producto)
 );
