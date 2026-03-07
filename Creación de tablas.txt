@@ -26,4 +26,18 @@ CREATE TABLE Tipo_Producto (
 CREATE TABLE Perfil (
     Id_Perfil INT PRIMARY KEY,
     Tipo_Perfil VARCHAR(50) NOT NULL
+
+);
+
+CREATE TABLE Factura_Venta (
+    Id_Factura_Venta INT PRIMARY KEY,
+    Fecha_Inicio DATE,
+    Fecha_Fin DATE,
+    Estado VARCHAR(50),
+    Id_Cliente INT,
+    Id_Usuario INT,
+    Id_Tienda INT,
+    FOREIGN KEY (Id_Cliente) REFERENCES Cliente(Id_Cliente),
+    FOREIGN KEY (Id_Usuario) REFERENCES Usuario(Id_Usu),
+    FOREIGN KEY (Id_Tienda) REFERENCES Tienda(Id_Tienda)
 );
